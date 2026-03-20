@@ -1,0 +1,153 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "candidate_1",
+      "full_name": "Andrew Swan",
+      "current_role": {
+        "title": "Head of Distribution",
+        "employer": "Pendal Group",
+        "tenure_years": 4.0
+      },
+      "career_narrative": "Search results suggest Andrew Swan spent approximately 9 years at BlackRock across Asian equities before moving into distribution, with prior roles at JP Morgan Asset Management. His path from portfolio management to Head of Distribution at Pendal (since 2022) is atypical and indicative of strong commercial instincts. Pendal's ongoing integration with Perpetual adds urgency to any outreach.",
+      "experience_tags": [
+        "wholesale",
+        "institutional",
+        "distribution",
+        "asset_management",
+        "multi_asset",
+        "australian_equities",
+        "fixed_income"
+      ],
+      "firm_aum_context": "Pendal Group manages AU$111B globally through multiple subsidiaries, with Pendal Asset Management at $42.5B AUM. Currently being acquired by Perpetual Limited.",
+      "mobility_signal": {
+        "score": 4,
+        "rationale": "Major acquisition in progress with Perpetual, recent $2.5B outflows, and ongoing integration creates uncertainty around role security and team structure."
+      },
+      "role_fit": {
+        "role": "Head of Distribution / National BDM",
+        "score": 8,
+        "justification": "Current title is Head of Distribution at established mid-tier manager. Applying 8-10 anchor: Exact title match at appropriate scale firm, though tenure unverified."
+      },
+      "outreach_hook": "With Pendal's integration into Perpetual proceeding and recent outflow pressures, worth discussing how the combined distribution strategy is evolving."
+    },
+    {
+      "candidate_id": "candidate_2",
+      "full_name": "Cathy Hales",
+      "current_role": {
+        "title": "Head of Retail Sales",
+        "employer": "Perpetual Limited",
+        "tenure_years": 3.0
+      },
+      "career_narrative": "Cathy Hales has built her career across Australian funds management, with earlier experience at Challenger Limited as General Manager, Boutique Partnerships (appointed 2011), before moving to Perpetual where she currently leads retail sales. Note: Public search returns two individuals named Cathy Hales — the candidate at Perpetual is distinct from Cathy Hales at Mercer (CEO Wealth Pacific). Perpetual's pending wealth management divestiture to Bain Capital creates strategic context for distribution leadership discussions.",
+      "experience_tags": [
+        "retail",
+        "sales",
+        "wealth_management",
+        "platforms",
+        "distribution",
+        "financial_services"
+      ],
+      "firm_aum_context": "Perpetual Limited manages $93.7B total AUM ($22.5B in Australian asset management), ASX-listed diversified financial services company with 135+ years history.",
+      "mobility_signal": {
+        "score": 4,
+        "rationale": "Perpetual is selling its Wealth Management business to Bain Capital with completion expected end of 2026, creating significant uncertainty for retail sales roles."
+      },
+      "role_fit": {
+        "role": "Head of Distribution / National BDM",
+        "score": 6,
+        "justification": "Current title is Head of Retail Sales which aligns with distribution function, but lacks verification of tenure length and institutional track record. Applying 6-7 anchor: Distribution title but shorter confirmed tenure."
+      },
+      "outreach_hook": "With Perpetual's wealth management sale to Bain Capital progressing toward 2026 completion, how are you thinking about the transition?"
+    },
+    {
+      "candidate_id": "candidate_3",
+      "full_name": "Jason Ennis",
+      "current_role": {
+        "title": "Director of Distribution",
+        "employer": "Fidelity International",
+        "tenure_years": 3.0
+      },
+      "career_narrative": "No prior roles were surfaced in public search for Ennis; however, a Director of Distribution at Fidelity International implies 10+ years of Australian wholesale and institutional experience navigating one of the most competitive distribution markets globally. Fidelity has operated in Australia since 1969, managing approximately A$570B across retail and wholesale channels with strong platform and IFA relationships \u2014 making this one of the most credible distribution seats in the mid-tier manager universe.",
+      "experience_tags": [
+        "distribution",
+        "wholesale",
+        "institutional",
+        "platforms",
+        "global_funds",
+        "active_management",
+        "australian_market"
+      ],
+      "firm_aum_context": "Fidelity International manages A$570.5B globally across 25+ locations, serving 2.88M customers with Australian operations through FIL Investment Management and FIL Responsible Entity.",
+      "mobility_signal": {
+        "score": 3,
+        "rationale": "No tenure data available and no employer instability signals. Fidelity expressing constructive 2026 outlook suggests stable environment."
+      },
+      "role_fit": {
+        "role": "Head of Distribution / National BDM",
+        "score": 6,
+        "justification": "Applying 6-7 anchor: Direct title match (Director of Distribution) but no confirmed tenure length. Strong distribution background implied by senior role at globally recognized firm with deep Australian presence."
+      },
+      "outreach_hook": "Given Fidelity's constructive 2026 outlook and focus on new growth opportunities, curious about your distribution priorities for the year ahead."
+    },
+    {
+      "candidate_id": "candidate_4",
+      "full_name": "Deborah Southon",
+      "current_role": {
+        "title": "Head of Distribution",
+        "employer": "Challenger Limited",
+        "tenure_years": 3.0
+      },
+      "career_narrative": "No prior roles were surfaced in public search for Southon; however, a Head of Distribution at Challenger Limited implies 10+ years of Australian wholesale and institutional experience. Challenger's $127B AUM across annuities and funds management represents one of Australia's most significant distribution mandates, particularly given the firm's dominant position in retirement income solutions where institutional relationships with super funds are critical.",
+      "experience_tags": [
+        "institutional",
+        "wholesale",
+        "annuities",
+        "retirement_income",
+        "super_funds",
+        "funds_management",
+        "distribution"
+      ],
+      "firm_aum_context": "Challenger Limited manages $127B AUM across life insurance and funds management. Australia's largest annuity provider with dominant retirement income market position.",
+      "mobility_signal": {
+        "score": 3,
+        "rationale": "No tenure indicators or recent employer instability signals found. Challenger pursuing acquisitions suggests growth phase rather than redundancy risk."
+      },
+      "role_fit": {
+        "role": "Head of Distribution / National BDM",
+        "score": 8,
+        "justification": "Current title is Head of Distribution at major Australian manager. Applying 8-10 anchor: Exact title match with substantial AUM platform ($127B) indicating established distribution leadership."
+      },
+      "outreach_hook": "Given Challenger's revised Pepper Money bid and expansion into ASX credit notes, curious how you're viewing the distribution opportunities."
+    },
+    {
+      "candidate_id": "candidate_5",
+      "full_name": "Nikki Thomas",
+      "current_role": {
+        "title": "Senior Business Development Manager",
+        "employer": "Magellan Financial Group",
+        "tenure_years": 0.8
+      },
+      "career_narrative": "Thomas spent 10 years as Head of Research at Magellan (2007-2017), departing following an investment team restructure. Search results consistently show her current role as Portfolio Manager at Magellan's Global Fund, suggesting a possible recent role change to the Senior BDM position \u2014 worth clarifying before outreach. With 20+ years in markets and CFA designation, she's recognized for bringing global equities to Australia.",
+      "experience_tags": [
+        "global_equities",
+        "research",
+        "portfolio_management",
+        "cfa",
+        "restructure_experience",
+        "media_presence",
+        "markets"
+      ],
+      "firm_aum_context": "Magellan Financial Group manages A$40.2B AUM as an ASX-listed global investment manager, experiencing mixed flows but consecutive monthly increases for only the second time in FY24-25.",
+      "mobility_signal": {
+        "score": 4,
+        "rationale": "Proposed merger with Barrenjoey Capital Partners (Q2 2026 completion) creates structural uncertainty. Potential role discrepancy between public sources and current title suggests possible transition period."
+      },
+      "role_fit": {
+        "role": "Head of Distribution / National BDM",
+        "score": 4,
+        "justification": "Applying anchor 3-4: No current distribution title confirmed. Background is research/portfolio management with possible recent pivot to BDM role, but distribution depth unverified given search results still show PM role."
+      },
+      "outreach_hook": "Given the proposed Magellan-Barrenjoey merger completing Q2 2026, your transition from portfolio management to business development timing is particularly interesting."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+# ── Secrets ──────────────────────────────────────────────────────────────────
+.env
+*.pem
+*.key
+
+# ── Development cache (not part of submission) ────────────────────────────────
+.cache/
+
+# ── Python artefacts ─────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# ── Internal development files (not part of submission) ──────────────────────
+versions/
+output_v4_reference.json
+AGENTS.md
+
+# ── Task brief PDF (copyright, not ours to redistribute) ─────────────────────
+PPP_AI_Intern_Task_Brief_v2.pdf
+
+# ── Generated output: include PDFs and output.json, exclude zip + junk ───────
+output/briefings.zip
+output/.DS_Store
+
+# ── OS noise ─────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo

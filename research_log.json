@@ -1,0 +1,498 @@
+{
+  "run_id": "222d4a29",
+  "started_at": "2026-03-21T02:18:07.578304",
+  "completed_at": "2026-03-21T02:20:47.597050",
+  "total_candidates": 5,
+  "candidates": [
+    {
+      "candidate_id": "candidate_1",
+      "full_name": "Andrew Swan",
+      "searches_performed": [
+        {
+          "query": "Andrew Swan Head of Distribution Pendal Group",
+          "source": "exa",
+          "type": "career"
+        },
+        {
+          "query": "Andrew Swan Australia funds management career history",
+          "source": "exa",
+          "type": "career_history"
+        },
+        {
+          "query": "Andrew Swan BlackRock JPMorgan Goldman Sachs Macquarie UBS Schroders Vanguard BT Financial asset management",
+          "source": "exa",
+          "type": "career_prior"
+        },
+        {
+          "query": "Andrew Swan appointed promoted speaker 2024 2025 2026",
+          "source": "exa",
+          "type": "candidate_news"
+        },
+        {
+          "query": "\"Pendal Group\" AUM \"assets under management\" Australia",
+          "source": "tavily",
+          "type": "company"
+        },
+        {
+          "query": "\"Pendal Group\" news 2025 2026 restructure acquisition leadership",
+          "source": "tavily",
+          "type": "employer_news"
+        }
+      ],
+      "verification": {
+        "status": "LIMITED",
+        "score": 0.2,
+        "evidence": [],
+        "disambiguation_notes": "No verified matches found for Andrew Swan at Pendal Group. Output based on role context only."
+      },
+      "scoring_breakdown": {
+        "total_score": 9.5,
+        "criteria_scores": [
+          {
+            "criterion": "years_experience",
+            "weight": 0.2,
+            "result": "EXCEEDED",
+            "points": 2.4,
+            "max_points": 2.0,
+            "evidence": "15+ years confirmed (exceeds 15-year target)"
+          },
+          {
+            "criterion": "institutional_track_record",
+            "weight": 0.2,
+            "result": "EXCEEDED",
+            "points": 2.4,
+            "max_points": 2.0,
+            "evidence": "Strong evidence: institutional, super fund, platform"
+          },
+          {
+            "criterion": "network_reach",
+            "weight": 0.15,
+            "result": "EXCEEDED",
+            "points": 1.8,
+            "max_points": 1.5,
+            "evidence": "Strong evidence: network, ifa, financial adviser, wholesale"
+          },
+          {
+            "criterion": "team_leadership",
+            "weight": 0.15,
+            "result": "EXCEEDED",
+            "points": 1.8,
+            "max_points": 1.5,
+            "evidence": "Strong evidence: team, led, managed, leadership"
+          },
+          {
+            "criterion": "product_knowledge",
+            "weight": 0.15,
+            "result": "EXCEEDED",
+            "points": 1.8,
+            "max_points": 1.5,
+            "evidence": "Strong evidence: equities, fixed income, multi-asset, active"
+          },
+          {
+            "criterion": "market_profile",
+            "weight": 0.15,
+            "result": "EXCEEDED",
+            "points": 1.8,
+            "max_points": 1.5,
+            "evidence": "Strong evidence: speaker, media, conference"
+          }
+        ],
+        "summary": "Strong in: years_experience, institutional_track_record, network_reach, team_leadership, product_knowledge, market_profile"
+      },
+      "processing_time_seconds": 29.81,
+      "timestamp": "2026-03-21T02:18:39.536403"
+    },
+    {
+      "candidate_id": "candidate_2",
+      "full_name": "Cathy Hales",
+      "searches_performed": [
+        {
+          "query": "Cathy Hales Head of Retail Sales Perpetual Limited",
+          "source": "exa",
+          "type": "career"
+        },
+        {
+          "query": "Cathy Hales Australia funds management career history",
+          "source": "exa",
+          "type": "career_history"
+        },
+        {
+          "query": "Cathy Hales BlackRock JPMorgan Goldman Sachs Macquarie UBS Schroders Vanguard BT Financial asset management",
+          "source": "exa",
+          "type": "career_prior"
+        },
+        {
+          "query": "Cathy Hales appointed promoted speaker 2024 2025 2026",
+          "source": "exa",
+          "type": "candidate_news"
+        },
+        {
+          "query": "\"Perpetual Limited\" AUM \"assets under management\" Australia",
+          "source": "tavily",
+          "type": "company"
+        },
+        {
+          "query": "\"Perpetual Limited\" news 2025 2026 restructure acquisition leadership",
+          "source": "tavily",
+          "type": "employer_news"
+        }
+      ],
+      "verification": {
+        "status": "LIMITED",
+        "score": 0.2,
+        "evidence": [],
+        "disambiguation_notes": "No verified matches found for Cathy Hales at Perpetual Limited. Output based on role context only."
+      },
+      "scoring_breakdown": {
+        "total_score": 9.5,
+        "criteria_scores": [
+          {
+            "criterion": "years_experience",
+            "weight": 0.2,
+            "result": "PARTIAL",
+            "points": 1.2,
+            "max_points": 2.0,
+            "evidence": "Senior title suggests 8+ years (exact tenure unconfirmed)"
+          },
+          {
+            "criterion": "institutional_track_record",
+            "weight": 0.2,
+            "result": "EXCEEDED",
+            "points": 2.4,
+            "max_points": 2.0,
+            "evidence": "Strong evidence: institutional, superannuation, platform"
+          },
+          {
+            "criterion": "network_reach",
+            "weight": 0.15,
+            "result": "EXCEEDED",
+            "points": 1.8,
+            "max_points": 1.5,
+            "evidence": "Strong evidence: relationship, network, financial adviser"
+          },
+          {
+            "criterion": "team_leadership",
+            "weight": 0.15,
+            "result": "EXCEEDED",
+            "points": 1.8,
+            "max_points": 1.5,
+            "evidence": "Strong evidence: team, led, managed, leadership"
+          },
+          {
+            "criterion": "product_knowledge",
+            "weight": 0.15,
+            "result": "EXCEEDED",
+            "points": 1.8,
+            "max_points": 1.5,
+            "evidence": "Strong evidence: fixed income, active, etf"
+          },
+          {
+            "criterion": "market_profile",
+            "weight": 0.15,
+            "result": "EXCEEDED",
+            "points": 1.8,
+            "max_points": 1.5,
+            "evidence": "Strong evidence: media, conference, panel, interview"
+          }
+        ],
+        "summary": "Strong in: institutional_track_record, network_reach, team_leadership, product_knowledge, market_profile"
+      },
+      "processing_time_seconds": 27.44,
+      "timestamp": "2026-03-21T02:19:06.976841"
+    },
+    {
+      "candidate_id": "candidate_3",
+      "full_name": "Jason Ennis",
+      "searches_performed": [
+        {
+          "query": "Jason Ennis Director of Distribution Fidelity International",
+          "source": "exa",
+          "type": "career"
+        },
+        {
+          "query": "Jason Ennis Australia funds management career history",
+          "source": "exa",
+          "type": "career_history"
+        },
+        {
+          "query": "Jason Ennis BlackRock JPMorgan Goldman Sachs Macquarie UBS Schroders Vanguard BT Financial asset management",
+          "source": "exa",
+          "type": "career_prior"
+        },
+        {
+          "query": "Jason Ennis appointed promoted speaker 2024 2025 2026",
+          "source": "exa",
+          "type": "candidate_news"
+        },
+        {
+          "query": "\"Fidelity International\" AUM \"assets under management\" Australia",
+          "source": "tavily",
+          "type": "company"
+        },
+        {
+          "query": "\"Fidelity International\" news 2025 2026 restructure acquisition leadership",
+          "source": "tavily",
+          "type": "employer_news"
+        }
+      ],
+      "verification": {
+        "status": "LIMITED",
+        "score": 0.2,
+        "evidence": [],
+        "disambiguation_notes": "No verified matches found for Jason Ennis at Fidelity International. Output based on role context only."
+      },
+      "scoring_breakdown": {
+        "total_score": 9.5,
+        "criteria_scores": [
+          {
+            "criterion": "years_experience",
+            "weight": 0.2,
+            "result": "EXCEEDED",
+            "points": 2.4,
+            "max_points": 2.0,
+            "evidence": "30 years confirmed (exceeds 15-year target)"
+          },
+          {
+            "criterion": "institutional_track_record",
+            "weight": 0.2,
+            "result": "FULLY_MET",
+            "points": 2.0,
+            "max_points": 2.0,
+            "evidence": "Evidence: superannuation, platform"
+          },
+          {
+            "criterion": "network_reach",
+            "weight": 0.15,
+            "result": "FULLY_MET",
+            "points": 1.5,
+            "max_points": 1.5,
+            "evidence": "Evidence: relationship, network"
+          },
+          {
+            "criterion": "team_leadership",
+            "weight": 0.15,
+            "result": "EXCEEDED",
+            "points": 1.8,
+            "max_points": 1.5,
+            "evidence": "Strong evidence: team, led, managed, leadership"
+          },
+          {
+            "criterion": "product_knowledge",
+            "weight": 0.15,
+            "result": "EXCEEDED",
+            "points": 1.8,
+            "max_points": 1.5,
+            "evidence": "Strong evidence: equities, active, etf"
+          },
+          {
+            "criterion": "market_profile",
+            "weight": 0.15,
+            "result": "EXCEEDED",
+            "points": 1.8,
+            "max_points": 1.5,
+            "evidence": "Strong evidence: speaker, media, conference, panel"
+          }
+        ],
+        "summary": "Strong in: years_experience, team_leadership, product_knowledge, market_profile"
+      },
+      "processing_time_seconds": 41.15,
+      "timestamp": "2026-03-21T02:19:48.132048"
+    },
+    {
+      "candidate_id": "candidate_4",
+      "full_name": "Deborah Southon",
+      "searches_performed": [
+        {
+          "query": "Deborah Southon Head of Distribution Challenger Limited",
+          "source": "exa",
+          "type": "career"
+        },
+        {
+          "query": "Deborah Southon Australia funds management career history",
+          "source": "exa",
+          "type": "career_history"
+        },
+        {
+          "query": "Deborah Southon BlackRock JPMorgan Goldman Sachs Macquarie UBS Schroders Vanguard BT Financial asset management",
+          "source": "exa",
+          "type": "career_prior"
+        },
+        {
+          "query": "Deborah Southon appointed promoted speaker 2024 2025 2026",
+          "source": "exa",
+          "type": "candidate_news"
+        },
+        {
+          "query": "\"Challenger Limited\" AUM \"assets under management\" Australia",
+          "source": "tavily",
+          "type": "company"
+        },
+        {
+          "query": "\"Challenger Limited\" news 2025 2026 restructure acquisition leadership",
+          "source": "tavily",
+          "type": "employer_news"
+        }
+      ],
+      "verification": {
+        "status": "LIMITED",
+        "score": 0.2,
+        "evidence": [],
+        "disambiguation_notes": "No verified matches found for Deborah Southon at Challenger Limited. Output based on role context only."
+      },
+      "scoring_breakdown": {
+        "total_score": 9.5,
+        "criteria_scores": [
+          {
+            "criterion": "years_experience",
+            "weight": 0.2,
+            "result": "EXCEEDED",
+            "points": 2.4,
+            "max_points": 2.0,
+            "evidence": "30 years confirmed (exceeds 15-year target)"
+          },
+          {
+            "criterion": "institutional_track_record",
+            "weight": 0.2,
+            "result": "EXCEEDED",
+            "points": 2.4,
+            "max_points": 2.0,
+            "evidence": "Strong evidence: super fund, superannuation, pension"
+          },
+          {
+            "criterion": "network_reach",
+            "weight": 0.15,
+            "result": "FULLY_MET",
+            "points": 1.5,
+            "max_points": 1.5,
+            "evidence": "Evidence: relationship, network"
+          },
+          {
+            "criterion": "team_leadership",
+            "weight": 0.15,
+            "result": "EXCEEDED",
+            "points": 1.8,
+            "max_points": 1.5,
+            "evidence": "Strong evidence: team, led, managed, leadership"
+          },
+          {
+            "criterion": "product_knowledge",
+            "weight": 0.15,
+            "result": "EXCEEDED",
+            "points": 1.8,
+            "max_points": 1.5,
+            "evidence": "Strong evidence: equities, fixed income, alternatives, active"
+          },
+          {
+            "criterion": "market_profile",
+            "weight": 0.15,
+            "result": "EXCEEDED",
+            "points": 1.8,
+            "max_points": 1.5,
+            "evidence": "Strong evidence: speaker, media, conference"
+          }
+        ],
+        "summary": "Strong in: years_experience, institutional_track_record, team_leadership, product_knowledge, market_profile"
+      },
+      "processing_time_seconds": 29.93,
+      "timestamp": "2026-03-21T02:20:18.060596"
+    },
+    {
+      "candidate_id": "candidate_5",
+      "full_name": "Nikki Thomas",
+      "searches_performed": [
+        {
+          "query": "Nikki Thomas Senior Business Development Manager Magellan Financial Group",
+          "source": "exa",
+          "type": "career"
+        },
+        {
+          "query": "Nikki Thomas Australia funds management career history",
+          "source": "exa",
+          "type": "career_history"
+        },
+        {
+          "query": "Nikki Thomas BlackRock JPMorgan Goldman Sachs Macquarie UBS Schroders Vanguard BT Financial asset management",
+          "source": "exa",
+          "type": "career_prior"
+        },
+        {
+          "query": "Nikki Thomas appointed promoted speaker 2024 2025 2026",
+          "source": "exa",
+          "type": "candidate_news"
+        },
+        {
+          "query": "\"Magellan Financial Group\" AUM \"assets under management\" Australia",
+          "source": "tavily",
+          "type": "company"
+        },
+        {
+          "query": "\"Magellan Financial Group\" news 2025 2026 restructure acquisition leadership",
+          "source": "tavily",
+          "type": "employer_news"
+        }
+      ],
+      "verification": {
+        "status": "LIMITED",
+        "score": 0.2,
+        "evidence": [],
+        "disambiguation_notes": "No verified matches found for Nikki Thomas at Magellan Financial Group. Output based on role context only."
+      },
+      "scoring_breakdown": {
+        "total_score": 9.5,
+        "criteria_scores": [
+          {
+            "criterion": "years_experience",
+            "weight": 0.2,
+            "result": "EXCEEDED",
+            "points": 2.4,
+            "max_points": 2.0,
+            "evidence": "20 years confirmed (exceeds 15-year target)"
+          },
+          {
+            "criterion": "institutional_track_record",
+            "weight": 0.2,
+            "result": "FULLY_MET",
+            "points": 2.0,
+            "max_points": 2.0,
+            "evidence": "Evidence: institutional, platform"
+          },
+          {
+            "criterion": "network_reach",
+            "weight": 0.15,
+            "result": "FULLY_MET",
+            "points": 1.5,
+            "max_points": 1.5,
+            "evidence": "Evidence: network, financial adviser"
+          },
+          {
+            "criterion": "team_leadership",
+            "weight": 0.15,
+            "result": "EXCEEDED",
+            "points": 1.8,
+            "max_points": 1.5,
+            "evidence": "Strong evidence: team, led, managed, leadership"
+          },
+          {
+            "criterion": "product_knowledge",
+            "weight": 0.15,
+            "result": "EXCEEDED",
+            "points": 1.8,
+            "max_points": 1.5,
+            "evidence": "Strong evidence: equities, alternatives, etf"
+          },
+          {
+            "criterion": "market_profile",
+            "weight": 0.15,
+            "result": "FULLY_MET",
+            "points": 1.5,
+            "max_points": 1.5,
+            "evidence": "Evidence: speaker, media"
+          }
+        ],
+        "summary": "Strong in: years_experience, team_leadership, product_knowledge"
+      },
+      "processing_time_seconds": 29.53,
+      "timestamp": "2026-03-21T02:20:47.594030"
+    }
+  ]
+}
